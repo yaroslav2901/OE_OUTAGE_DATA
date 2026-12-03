@@ -1,6 +1,6 @@
 {
     "regionId": "Chernihivoblenergo",
-    "lastUpdated": "2026-12-03T22:01:41.452Z",
+    "lastUpdated": "2026-12-03T22:06:06.969Z",
     "fact": {
         "data": {
             "1796335200": {
@@ -318,7 +318,7 @@
                 }
             }
         },
-        "update": "04.12.2026 00:00",
+        "update": "04.12.2026 00:05",
         "today": 1796335200
     },
     "preset": {
