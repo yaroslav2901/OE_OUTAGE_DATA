@@ -38,6 +38,10 @@
 👉 **Приєднуйтесь до спільноти:**  
 [![Telegram](https://img.shields.io/badge/Telegram-Приєднатися-blue?style=for-the-badge&logo=telegram)](https://t.me/OUTAGE_CHAT)
 
+📢 Знайшли помилку в графіках або роботі парсерів?
+
+Повідомте про неї в "Telegram-чаті OUTAGE_CHAT" (https://t.me/OUTAGE_CHAT). Допоможіть зробити дані точнішими!
+
 ---
 
 ## 💖 Підтримка 
