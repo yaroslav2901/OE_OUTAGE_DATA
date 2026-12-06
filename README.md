@@ -25,6 +25,7 @@
 - **Житомиробленерго**
 - **ДТЕК (Дніпро, Одеса, Київ та область)** → [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
 - **Дніпро ЦЕК** → [DNIPRO_CEK_PARSER](https://github.com/szheliab/DNIPRO_CEK_PARSER) від [szheliab](https://github.com/szheliab)
+- **Вінницяобленерго** → [gpv-voe-vinnytsia](https://github.com/vn-progr/gpv-voe-vinnytsia) від [vn-progr](https://github.com/vn-progr)
 
 Цей репозиторій містить **актуальні дані про відключення електроенергії**, представлені у форматі **JSON**, а також автоматично згенеровані **PNG-зображення** графіків:
 
