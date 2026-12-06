@@ -24,6 +24,7 @@
 - **Запоріжжяобленерго**
 - **Житомиробленерго**
 - **ДТЕК (Дніпро, Одеса, Київ та область)** → [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
+- **Дніпро ЦЕК** → [DNIPRO_CEK_PARSER](https://github.com/szheliab/DNIPRO_CEK_PARSER) від [szheliab](https://github.com/szheliab)
 
 Цей репозиторій містить **актуальні дані про відключення електроенергії**, представлені у форматі **JSON**, а також автоматично згенеровані **PNG-зображення** графіків:
 
