@@ -130,14 +130,6 @@ OE_OUTAGE_DATA/
 ```
 ---
 
-## 🤝 Community & Credits
-
-Дякуємо розробникам Home Assistant інтеграцій, які використовують дані OE_OUTAGE_DATA:
-- [chaichuk](https://github.com/chaichuk) — Svitlo Live
-- [ALERTua](https://github.com/ALERTua)   — ha-svitlo-yeah
-
----
-
 ## 📜 Умови використання та ліцензія
 
 Дані репозиторію OE_OUTAGE_DATA дозволено використовувати у власних проєктах, вебсайтах, мобільних застосунках, Telegram-ботах та інших сервісах відповідно до умов ліцензії.
