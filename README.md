@@ -99,16 +99,6 @@
 - 👤 Розробник: [chaichuk](https://github.com/chaichuk)
 - 🔗 [GitHub — Svitlo Live](https://github.com/chaichuk/svitlo_live)
 
-### 🧩 Сторонні парсери та джерела даних
-
-Дані окремих регіонів також доповнюються завдяки роботі сторонніх розробників та їхніх проєктів.
-
-| Регіон / оператор | Проєкт | Розробник |
-|---|---|---|
-| ДТЕК (Дніпро, Одеса, Київ та область) | [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) | [uapowerguardkit](https://github.com/uapowerguardkit) |
-| Дніпро ЦЕК | [DNIPRO_CEK_PARSER](https://github.com/szheliab/DNIPRO_CEK_PARSER) | [szheliab](https://github.com/szheliab) |
-| Вінницяобленерго | [gpv-voe-vinnytsia](https://github.com/vn-progr/gpv-voe-vinnytsia) | [vn-progr](https://github.com/vn-progr) |
-
 ### 🤝 Додати свій проєкт
 
 Створили Telegram-бота, мобільний застосунок, інтеграцію Home Assistant або інший сервіс, який використовує дані **OE_OUTAGE_DATA**?
