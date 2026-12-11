@@ -1,6 +1,6 @@
 {
   "regionId": "Khmelnytskoblenerho",
-  "lastUpdated": "2026-12-11T08:43:29.598Z",
+  "lastUpdated": "2026-12-11T09:32:22.959Z",
   "fact": {
     "data": {
       "1796940000": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "11.12.2026 10:43",
+    "update": "11.12.2026 11:32",
     "today": 1796940000
   },
   "preset": {
