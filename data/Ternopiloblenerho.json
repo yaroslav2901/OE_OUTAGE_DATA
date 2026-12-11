@@ -1,6 +1,6 @@
 {
   "regionId": "Ternopil",
-  "lastUpdated": "2026-12-11T05:41:16.821Z",
+  "lastUpdated": "2026-12-11T06:01:50.045Z",
   "fact": {
     "data": {
       "1796940000": {
@@ -39,7 +39,7 @@
           "6": "yes",
           "7": "msecond",
           "8": "msecond",
-          "9": "no",
+          "9": "mfirst",
           "10": "mfirst",
           "11": "yes",
           "12": "yes",
@@ -65,7 +65,7 @@
           "6": "yes",
           "7": "msecond",
           "8": "msecond",
-          "9": "no",
+          "9": "mfirst",
           "10": "mfirst",
           "11": "yes",
           "12": "yes",
@@ -90,8 +90,8 @@
           "5": "yes",
           "6": "yes",
           "7": "yes",
-          "8": "msecond",
-          "9": "no",
+          "8": "yes",
+          "9": "mfirst",
           "10": "mfirst",
           "11": "yes",
           "12": "yes",
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "11.12.2026 07:41",
+    "update": "11.12.2026 08:01",
     "today": 1796940000
   },
   "preset": {
