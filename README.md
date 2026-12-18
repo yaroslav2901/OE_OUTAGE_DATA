@@ -19,7 +19,7 @@
 - **Харківобленерго**
 - **Львівобленерго**
 - **Прикарпаттяобленерго**
-- **Полтаваобленерго**
+- **Полтаваобленерго** → дзеркало [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
 - **Рівнеобленерго**
 - **Тернопільобленерго**
 - **Закарпаттяобленерго**
