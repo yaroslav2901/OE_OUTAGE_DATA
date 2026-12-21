@@ -188,7 +188,7 @@ OE_OUTAGE_DATA/
 
 Першоджерелами інформації про графіки відключень є відповідні оператори систем розподілу (обленерго). Ця ліцензія не поширює права автора на матеріали третіх осіб.
 
-Повний текст ліцензії: [LICENSE](https://github.com/yaroslav2901/OE_OUTAGE_DATA/blob/main/LICENSE)
+Повний текст ліцензії: [LICENSE](https://github.com/yaroslav2901/OE_OUTAGE_DATA/blob/main/LICENSE.md)
 
 ---
 
