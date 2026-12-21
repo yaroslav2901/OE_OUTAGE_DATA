@@ -19,7 +19,7 @@
 - **Харківобленерго**
 - **Львівобленерго**
 - **Прикарпаттяобленерго**
-- **Полтаваобленерго** → дзеркало [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
+- **Полтаваобленерго** 
 - **Рівнеобленерго**
 - **Тернопільобленерго**
 - **Закарпаттяобленерго**
@@ -28,6 +28,7 @@
 - **ДТЕК (Дніпро, Одеса, Київ та область)** → [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
 - **Дніпро ЦЕК** → [DNIPRO_CEK_PARSER](https://github.com/szheliab/DNIPRO_CEK_PARSER) від [szheliab](https://github.com/szheliab)
 - **Вінницяобленерго** → [gpv-voe-vinnytsia](https://github.com/vn-progr/gpv-voe-vinnytsia) від [vn-progr](https://github.com/vn-progr)
+- **Полтаваобленерго** → дзеркало [outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) від [uapowerguardkit](https://github.com/uapowerguardkit)
 
 Цей репозиторій містить **актуальні дані про відключення електроенергії**, представлені у форматі **JSON**, а також автоматично згенеровані **PNG-зображення** графіків:
 
