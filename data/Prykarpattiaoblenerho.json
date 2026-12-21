@@ -1,6 +1,6 @@
 {
   "regionId": "Ivano-Frankivsk",
-  "lastUpdated": "2026-12-21T08:52:19.683Z",
+  "lastUpdated": "2026-12-21T12:31:04.385Z",
   "fact": {
     "data": {
       "1797811200": {
@@ -318,7 +318,7 @@
         }
       }
     },
-    "update": "21.12.2026 10:52",
+    "update": "21.12.2026 14:30",
     "today": 1797811200
   },
   "preset": {
